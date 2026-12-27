@@ -1,0 +1,17 @@
+[package]
+name = "backrun-onchain-sdk"
+version = "0.4.0"
+edition = "2021"
+publish = false
+description = "Instruction builder for the backrun-onchain program (BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX), program build v203"
+license = "Apache-2.0"
+repository = "https://github.com/backrun-bot/backrun-onchain-sdk"
+
+# Its own workspace, so it can sit inside another one.
+[workspace]
+
+[dependencies]
+solana-instruction = "=3.0.0"
+# curve25519 is what find_program_address needs (address derivation).
+solana-pubkey = { version = "=3.0.0", features = ["curve25519"] }
+thiserror = "1.0.63"

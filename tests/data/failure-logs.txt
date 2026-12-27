@@ -1,0 +1,87 @@
+# Real logs of the deployed program, failure lines only. One block per case: "== name".
+== landed
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX invoke [1]
+Program log: Powered by BackRun.bot
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb success
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb success
+Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+Program pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA success
+Program pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA success
+Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX success
+== 55
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX invoke [1]
+Program log: Powered by BackRun.bot
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX failed: custom program error: 0x37
+== 144
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX invoke [1]
+Program log: Powered by BackRun.bot
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX failed: custom program error: 0x90
+== 0
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX invoke [1]
+Program log: Powered by BackRun.bot
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX failed: custom program error: 0x0
+== pump6027
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX invoke [1]
+Program log: Powered by BackRun.bot
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb success
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+Program pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA failed: custom program error: 0x178b
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX failed: custom program error: 0x178b
+== compute_a
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX invoke [1]
+Program log: Powered by BackRun.bot
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb success
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo success
+Program pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA failed: Computational budget exceeded
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX failed: Computational budget exceeded
+== compute_b
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program ComputeBudget111111111111111111111111111111 invoke [1]
+Program ComputeBudget111111111111111111111111111111 success
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX invoke [1]
+Program log: Powered by BackRun.bot
+Program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo failed: exceeded CUs meter at BPF instruction
+Program BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX failed: Program failed to complete
