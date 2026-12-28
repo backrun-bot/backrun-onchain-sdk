@@ -115,7 +115,7 @@ pub struct RaydiumV4Pool {
 }
 
 /// Tessera V (venue 5). Group: pool, authority (readonly), vault_a, vault_b.
-/// NOT routed by the deployed build (v203): build() refuses a menu with it
+/// NOT routed by the live program: build() refuses a menu with it
 /// (SdkError::VenueOff; the program answers 133). Kept because the layout
 /// defines it and a later build may route it again.
 #[derive(Debug, Clone, PartialEq, Eq)]

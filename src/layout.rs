@@ -223,7 +223,7 @@ pub fn venue_known(venue: u8) -> bool {
     (venue as usize) < VENUE_TABLE && venue_block_len(venue, false).is_some()
 }
 
-/// Does the deployed build (v203) route the venue? Every venue the layout
+/// Does the live program route the venue? Every venue the layout
 /// defines except Tessera V (5), which the build was compiled without: a pool
 /// table naming it is refused with RouterVenueOff (133) before any account
 /// is read.

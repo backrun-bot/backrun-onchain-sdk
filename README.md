@@ -3,8 +3,18 @@
 Instruction builder for **backrun-onchain**, the on-chain arbitrage program at
 `BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX`.
 
-This version (0.4.0) targets program build **v203**, deployed 2026-12-25:
-router core version 4, account layout v2 with the 11-slot header.
+It works with the program that is live on mainnet. **A program upgrade does not
+make you update the SDK.** You must update only if the transaction format
+changes (today: router core version 4, account layout v2); we will announce
+that, and the program refuses an old format with error 130 before any money
+moves.
+
+New in 0.4.1 (documentation; transactions are built exactly as in 0.4.0):
+
+* The SDK is no longer tied to one program build. `TARGET_PROGRAM_VERSION` is
+  deprecated.
+* Host fees are yours: see [Host fees](#host-fees).
+* The reserve figures are from a new test of the live program.
 
 New in 0.4.0:
 
@@ -82,7 +92,7 @@ There are two instructions:
 
 ## Venues
 
-| id | venue | program | routed by v203 |
+| id | venue | program | routed |
 |---|---|---|---|
 | 0 | Meteora DLMM | `LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo` | yes |
 | 2 | Meteora DAMM v2 (cp-amm) | `cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG` | yes |
@@ -94,7 +104,7 @@ There are two instructions:
 
 `router::supported_venues()` returns the eight routed venues. Tessera V is
 still part of the account layout (the SDK keeps `TesseraPool` and its tables),
-but the deployed build was compiled without it: `build()` refuses a menu with
+but the live program was compiled without it: `build()` refuses a menu with
 a Tessera pool (`SdkError::VenueOff`), as the program would with 133.
 
 Which route the program can SIZE for a given mix is its own decision; a route
@@ -352,6 +362,27 @@ Compiled into the deployed program:
 The venues' own swap fees are inside the swaps and are what the sizer
 prices.
 
+### Host fees
+
+Meteora DLMM, DLMM Pro and DAMM v2 share a part of their own protocol fee with
+whoever brings the swap (host fee or referral fee). **It goes to you:** the
+program has the venue pay it into your base token account (wSOL or USDC)
+during the swap. It does not make the swap more expensive, and there is
+nothing to set and no account to add.
+
+It is part of the trade's gain, so it helps to reach `min_profit`, and the 10%
+fee applies to it like to the rest. In our test it added about 1% to the
+trader's profit.
+
+**It is not claimed on every trade:**
+
+* The payment costs a little compute. On DLMM and DLMM Pro the program skips
+  it when the budget leaves no room for it: the trade itself comes first.
+* It is claimed only where the venue pays it in the base token. Some pools
+  take their fee in the other token.
+
+So treat it as an extra and do not count on it in your quotes.
+
 ## Compute budget
 
 ### The reserve: a cheap insurance
@@ -367,23 +398,23 @@ the program is told. **The SDK adds 15,000 for you.** That is our
 recommendation, not a rule: 10,000 is also good. Whatever you choose, **always
 keep it above 5,000**.
 
-How often it matters, in our test of 141,956 real opportunities:
+How often it matters, in our test of 124,991 real opportunities:
 
 | program's budget | trades that run out of compute, no reserve | with the 15,000 reserve |
 |---|---|---|
-| 180,000 | 1.56% | 0.003% |
-| 200,000 | 0.63% | 0.004% |
-| 220,000 | 0.12% | none |
-| 250,000 | 0.03% | 0.001% |
-| 340,000 and more | almost none | none |
+| 180,000 | 1.45% | 0.07% |
+| 200,000 | 0.48% | 0.01% |
+| 220,000 | 0.10% | 0.002% |
+| 250,000 | 0.03% | 0.002% |
+| 340,000 and more | almost none | almost none |
 
-How many of them each reserve saved, for budgets from 150,000 to 300,000:
+How many of them each reserve saved, for budgets from 180,000 to 300,000:
 
 | reserve | trades saved | |
 |---|---|---|
-| 15,000 | about 99% | recommended, the default |
-| 10,000 | about 97% | also good |
-| 5,000 | about 85% | the minimum; better to stay above it |
+| 15,000 | about 95% | recommended, the default |
+| 10,000 | about 89% | also good |
+| 5,000 | about 72% | the minimum; better to stay above it |
 
 It costs only the priority fee on the reserved units, so add it whenever the
 transaction has compute to spare.
@@ -483,8 +514,9 @@ What to know:
   (`SdkError::Estimate`).
 * It is for the program's own CU values: a menu that sets `cu_tail` or a CU
   knob is refused.
-* It belongs to the program build named in `TARGET_PROGRAM_VERSION`. After a
-  program upgrade, update the SDK too.
+* The figures are refreshed from time to time. An older SDK keeps working after
+  a program upgrade; its estimate may then be slightly off, which the reserve
+  covers.
 
 ### Estimating a 3-hop cycle
 

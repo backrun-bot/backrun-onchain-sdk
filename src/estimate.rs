@@ -6,8 +6,8 @@
 //! profit, the DLMM bins and the ticks the size crosses); the answer is the
 //! number for `ComputeBudget::new`.
 //!
-//! The table belongs to ONE program build (`constants::TARGET_PROGRAM_VERSION`).
-//! It is an estimate: rounded, close, and to be used with the reserve that
+//! The table is refreshed from time to time; on a newer program build it may be
+//! slightly off. It is an estimate: rounded, close, and to be used with the reserve that
 //! `ComputeBudget::new` adds.
 
 use crate::capital::CapitalMode;

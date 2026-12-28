@@ -1,9 +1,9 @@
 [package]
 name = "backrun-onchain-sdk"
-version = "0.4.0"
+version = "0.4.1"
 edition = "2021"
 publish = false
-description = "Instruction builder for the backrun-onchain program (BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX), program build v203"
+description = "Instruction builder for the backrun-onchain program (BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX)"
 license = "Apache-2.0"
 repository = "https://github.com/backrun-bot/backrun-onchain-sdk"
 

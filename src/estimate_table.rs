@@ -1,5 +1,4 @@
-//! GENERATED. The compute table of `estimate.rs`, for program build v203. Do not edit by hand:
-//! a program build with other compute costs ships with its own table.
+//! GENERATED. The compute table of `estimate.rs`. Do not edit by hand.
 
 use super::Leg::{self, *};
 

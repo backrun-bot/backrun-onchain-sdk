@@ -12,8 +12,9 @@ use solana_pubkey::Pubkey;
 /// The deployed program.
 pub const PROGRAM_ID: Pubkey = Pubkey::from_str_const("BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX");
 
-/// The program build this crate targets (deployed 2026-12-25). The
-/// compute table (estimate.rs) holds for this build only.
+/// The program build the compute table (estimate.rs) was measured on. Information
+/// only: later builds take the same transactions.
+#[deprecated(since = "0.4.1", note = "the SDK is not tied to a program build; only ROUTER_VERSION has to match")]
 pub const TARGET_PROGRAM_VERSION: &str = "v203";
 
 /// Account layout version carried by the MULTI core (byte 1 of the core).

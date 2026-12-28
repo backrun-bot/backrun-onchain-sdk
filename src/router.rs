@@ -439,7 +439,7 @@ impl RouterBuilder {
     }
 }
 
-/// Which venues the deployed build (v203) routes: eight. Tessera V is not
+/// Which venues the live program routes: eight. Tessera V is not
 /// among them (build() refuses it, the program would answer 133).
 pub fn supported_venues() -> [VenueId; 8] {
     [

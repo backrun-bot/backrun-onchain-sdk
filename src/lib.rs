@@ -1,7 +1,7 @@
 //! # backrun-onchain-sdk
 //!
 //! Instruction builder for the backrun-onchain program
-//! (`BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX`), program build v203,
+//! (`BackRN8iAAGeHRz8U6vUnXSbENa9YoMgtsNaNjrsNeAX`):
 //! account layout v2, router core version 4.
 //!
 //! The program takes a MENU of 2..=4 pools of one token (plus a bridge mint

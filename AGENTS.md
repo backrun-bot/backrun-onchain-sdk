@@ -53,8 +53,8 @@ protection, not a way to earn more: for better results raise the program's budge
 - The reserve goes ON TOP. Do not cut `units` to make room for it: a smaller search costs more
   than the reserve saves. A bot that asked for 250,000 until now uses `new(250_000)`, and the
   transaction asks for 265,000.
-- 15,000 is the recommended default, not a rule. 10,000 is also good (it saved about 97% of such
-  trades in our test, 15,000 about 99%, 5,000 about 85%). Always keep it above 5,000.
+- 15,000 is the recommended default, not a rule. 10,000 is also good (it saved about 89% of such
+  trades in our test, 15,000 about 95%, 5,000 about 72%). Always keep it above 5,000.
 - `.with_reserve(units)` REPLACES the 15,000. Needed when the transaction does more: the reserve + what
   the bot's other instructions use, + `KAMINO_FLASH_CU` with Kamino. For MULTI: `compute_reserve`.
 - The published benchmarks (https://www.backrun.bot/benchmarks.html) are with NO reserve. Compare
@@ -160,4 +160,6 @@ No number, and `Computational budget exceeded` or `exceeded CUs meter` in the lo
 - Then simulate one real trade by RPC (`simulateTransaction`, signature check off) with
   current pools. Error 55 means the build is RIGHT and there was no arbitrage.
 - Ask the owner before sending anything with real money.
-- `constants::TARGET_PROGRAM_VERSION` is the program build this SDK is for. After a program upgrade, update the SDK.
+- A program upgrade does not need an SDK update. Only a new transaction format does: the program then answers error 130.
+- Host fees (DLMM, DLMM Pro, DAMM v2) are paid to the payer's base token account by themselves, when the program claims them.
+  Nothing to set. They are not claimed on every trade: do not add them to the bot's quotes.
